@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>验证邮箱地址</title>
+    <script>
+        function isEmail(email){
+            if(email == ""){
+                alert("邮箱不能为空");
+            }
+            else if(email.split("@").length==1||email.split(".").length==1){
+                alert("邮箱地址必须包含@和.");
+            }
+            else{
+                var arr = email.split("@");
+                alert("邮箱地址正确，邮箱名称是："+arr[0]);
+            }
+        }
+    </script>
+</head>
+<body>
+    <input type="button" value="邮箱验证" onclick="isEmail(prompt('请输入正确的邮箱地址'))"/>
+</body>
+</html>
